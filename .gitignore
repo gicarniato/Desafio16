@@ -1,0 +1,9 @@
+# Arquivos compilados
+bin/
+*.class
+
+# Eclipse
+.metadata/
+.settings/
+*.project
+*.classpath
